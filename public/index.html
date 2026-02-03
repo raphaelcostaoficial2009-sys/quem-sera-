@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>🎮 Jogo de Perguntas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =====================
+       TELA INICIAL
+  ====================== -->
+  <section id="tela-inicial" class="tela">
+    <h1>🎮 Jogo de Perguntas</h1>
+
+    <div class="botoes-inicio">
+      <button onclick="criarSala('familia')">Criar sala (Família)</button>
+      <button onclick="criarSala('amigos')">Criar sala (Amigos)</button>
+    </div>
+  </section>
+
+  <!-- =====================
+       TELA DA SALA
+  ====================== -->
+  <section id="tela-sala" class="tela hidden">
+
+    <!-- Nome da sala -->
+    <h2 id="sala">Sala</h2>
+
+    <!-- Pergunta -->
+    <div class="card">
+      <h3 id="pergunta">Aguardando pergunta...</h3>
+    </div>
+
+    <!-- Jogadores -->
+    <div class="card">
+      <h3>Jogadores</h3>
+      <ul id="jogadores"></ul>
+    </div>
+
+    <!-- Área de voto -->
+    <div id="botoes" class="card hidden">
+      <p>Clique em um nome para votar 👇</p>
+    </div>
+
+    <!-- Resultado -->
+    <div class="card resultado hidden">
+      <h3 id="resultado"></h3>
+    </div>
+
+  </section>
+
+  <!-- =====================
+       SCRIPTS
+  ====================== -->
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
